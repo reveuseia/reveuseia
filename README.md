@@ -6,8 +6,8 @@
 </p>
 
 <p align="left">
-🔭 Currently working on <strong>Thesis and Internship at PT. Adira Dinamika Multi Finance </strong> <br/>
-🌱 Currently learning <strong>JavaScript, TypeScript, React Native</strong><br/>
+🔭 Currently working on <strong>PT. Bank Negara Indonesia, Tbk. As Back-End Developer </strong> <br/>
+🌱 Currently learning <strong>Java, Springboot, WebMethods, Data Stage</strong><br/>
 ⚡ Working as <strong> Fullstack Developer <strong/> <br/>
 📫 Visit my <a href = "https://jennifers-portfolio.vercel.app/">Portfolio</a><br/>
  <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/linkedin/linkedin-original.svg" width="20" height="20" alt="linkedin"/> Let's 
