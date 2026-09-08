@@ -6,7 +6,7 @@
 </p>
 
 <p align="left">
-🔭 Currently working on <strong>PT. Bank Negara Indonesia, Tbk. As Back-End Developer </strong> <br/>
+🔭 Currently working at <strong>PT. Bank Negara Indonesia, Tbk. As Back-End Developer </strong> <br/>
 🌱 Currently learning <strong>Java, Springboot, WebMethods, Data Stage</strong><br/>
 ⚡ Working as <strong> Fullstack Developer <strong/> <br/>
 📫 Visit my <a href = "https://jennifers-portfolio.vercel.app/">Portfolio</a><br/>
