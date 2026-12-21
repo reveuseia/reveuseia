@@ -19,8 +19,8 @@
 </h2>
 
 <p align="left">
-  ⚡Middleware - Back End Developer at <strong>PT. Bank Negara Indonesia, Tbk, Jakarta <strong/> <br/>
-  ⚡Ex Fullstack Developer Intern at <strong>PT. Adira Dinamika Multi Finance, Jakarta <strong/> <br/>
+  ⚡Middleware - Back End Developer at <strong>PT. Bank Negara Indonesia, Tbk., Jakarta <strong/> <br/>
+  ⚡Ex Fullstack Developer Intern at <strong>PT. Adira Dinamika Multi Finance, Tbk., Jakarta <strong/> <br/>
   ⚡Vrijwilligerswerkers (Volunteer) at <strong>Don Bosco Rijswijk, Netherlands <strong/> <br/>
 </p>
 
