@@ -6,9 +6,9 @@
 </p>
 
 <p align="left">
-🔭 Currently working at <strong>PT. Bank Negara Indonesia, Tbk. As Back-End Developer </strong> <br/>
+🔭 Currently working at <strong>PT. Bank Negara Indonesia, Tbk. As Middleware - Back End Developer </strong> <br/>
 🌱 Currently learning <strong>Java, Springboot, WebMethods, Data Stage</strong><br/>
-⚡ Working as <strong> Fullstack Developer <strong/> <br/>
+<!-- ⚡ Working as <strong> Fullstack Developer <strong/> <br/> -->
 📫 Visit my <a href = "https://jennifers-portfolio.vercel.app/">Portfolio</a><br/>
  <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/linkedin/linkedin-original.svg" width="20" height="20" alt="linkedin"/> Let's 
   <a href="www.linkedin.com/in/jennifer-angelique-wijaya">Connect!</a>
